@@ -1,0 +1,35 @@
+body {
+    font-family: Arial;
+    margin: 40px;
+    background: #f4f4f4;
+}
+
+h1 {
+    color: #003366;
+}
+
+form {
+    width: 350px;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+input, textarea, select, button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+button {
+    background: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+table {
+    background: white;
+    padding: 10px;
+}

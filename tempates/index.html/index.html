@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Report Cybercrime</h2>
+
+<form action="/submit" method="POST" enctype="multipart/form-data">
+    
+    <input type="text" name="name" placeholder="Your Name (Optional)">
+    
+    <input type="text" name="contact" placeholder="Contact Info" required>
+
+    <select name="type">
+        <option>Fake Link</option>
+        <option>Scam Message</option>
+        <option>Fraud</option>
+    </select>
+
+    <input type="text" name="link" placeholder="Suspicious Link">
+
+    <textarea name="description" placeholder="Describe the issue" required></textarea>
+
+    <input type="file" name="file">
+
+    <button type="submit">Submit Report</button>
+
+</form>
+
+{% endblock %}
